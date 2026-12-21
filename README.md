@@ -42,6 +42,21 @@ In Obsidian, open **Settings → Community plugins → Browse** and search for "
 
 To install manually, download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/musashi-fluence/drag-width/releases/latest) into `<vault>/.obsidian/plugins/drag-width/`, then turn the plugin on.
 
+Release files are built from this repository by GitHub Actions and carry [artifact attestations](https://docs.github.com/en/actions/concepts/security/artifact-attestations). To verify a file:
+
+```sh
+gh attestation verify main.js -R musashi-fluence/drag-width
+```
+
+## Development
+
+```sh
+npm ci
+npm run build
+```
+
+The source is in `src/main.js`. The build writes `main.js` to the root of the repository.
+
 ## Support
 
 If the plugin is useful to you, you can support its development on [Buy Me a Coffee](https://buymeacoffee.com/fluence_llc).
