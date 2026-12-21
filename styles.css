@@ -1,0 +1,104 @@
+.drag-width-host {
+  position: relative;
+}
+
+.drag-width-host .cm-sizer > *,
+.drag-width-host .markdown-preview-sizer > * {
+  --file-line-width: 100%;
+}
+
+.drag-width-host.is-width-animating .cm-sizer,
+.drag-width-host.is-width-animating .markdown-preview-sizer {
+  transition: max-width 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.drag-width-host.is-width-dragging {
+  user-select: none;
+}
+
+.drag-width-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  z-index: 5;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.drag-width-handle::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 4px;
+  height: 40px;
+  border-radius: 2px;
+  background: var(--text-faint);
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity 150ms, height 150ms, background-color 150ms;
+}
+
+.drag-width-handle.mod-left::before {
+  right: 2px;
+}
+
+.drag-width-handle.mod-right::before {
+  left: 2px;
+}
+
+.drag-width-host:hover > .drag-width-handle::before {
+  opacity: 0.3;
+}
+
+.drag-width-host > .drag-width-handle:hover::before,
+.drag-width-host.is-width-dragging > .drag-width-handle::before {
+  height: 56px;
+  background: var(--interactive-accent);
+  opacity: 1;
+}
+
+.drag-width-host:not(.is-width-dragging) > .drag-width-handle:active::before {
+  height: 48px;
+}
+
+.drag-width-label {
+  position: absolute;
+  top: 50%;
+  padding: 4px 10px;
+  border-radius: var(--radius-s);
+  background: var(--background-modifier-message);
+  color: #fff;
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  transition: background-color 100ms;
+  pointer-events: none;
+}
+
+.drag-width-label.is-snapped {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.mod-left > .drag-width-label {
+  left: calc(100% + 8px);
+}
+
+.mod-right > .drag-width-label {
+  right: calc(100% + 8px);
+}
+
+.status-bar-item.drag-width-status {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drag-width-host.is-width-animating .cm-sizer,
+  .drag-width-host.is-width-animating .markdown-preview-sizer,
+  .drag-width-handle::before,
+  .drag-width-label {
+    transition: none;
+  }
+}

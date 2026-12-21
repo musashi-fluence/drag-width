@@ -1,0 +1,66 @@
+# Drag Width
+
+Drag the edges of your notes to set their width, as a percentage of the pane or in pixels.
+
+[日本語](#日本語)
+
+## Features
+
+- **Drag to resize.** Move the bar on either side of the text. The other side follows, so the note stays centered.
+- **Relative or fixed.** Use a percentage that adapts to the pane, or a fixed width in pixels.
+- **Double-click to switch.** Double-click a bar to go to the default width. Double-click again for full width.
+- **Your own default.** Save the current width as the default from the menu.
+- **Works in editing and reading views**, with 10 interface languages.
+
+## Usage
+
+| Action | Result |
+|---|---|
+| Drag a bar | Change the width. It snaps to the default and full widths. |
+| Press `Esc` while dragging | Cancel and go back to the previous width |
+| Double-click a bar | Switch between the default and full widths |
+| Click the width in the status bar, or the ↔ ribbon icon | Open the menu |
+
+These commands can be given hotkeys in **Settings → Hotkeys**:
+
+- Increase width
+- Decrease width
+- Toggle full width
+- Reset to default width
+
+The width applies to all notes and is kept after a restart. On mobile the bars are hidden, so use the menu or commands.
+
+## Notes
+
+- Changing the width turns on **Settings → Editor → Readable line length**, which Obsidian needs in order to limit the text width.
+- Until you save your own default, the default width is the one set by Obsidian or your theme (700px in Obsidian).
+- The plugin collects no data and makes no network requests. The support item in the menu opens a web page in your browser.
+
+## Installation
+
+In Obsidian, open **Settings → Community plugins → Browse** and search for "Drag Width".
+
+To install manually, download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/musashi-fluence/drag-width/releases/latest) into `<vault>/.obsidian/plugins/drag-width/`, then turn the plugin on.
+
+## Support
+
+If the plugin is useful to you, you can support its development on [Buy Me a Coffee](https://buymeacoffee.com/fluence_llc).
+
+---
+
+## 日本語
+
+ノートの左右のバーをドラッグして、本文の幅を変えるプラグインです。幅はペインに対する割合（%）か、固定（px）で指定できます。
+
+- **ドラッグ：** 左右どちらかのバーを動かすと、左右対称に幅が変わります。デフォルトの幅と全幅の近くでは吸い付くように止まります。`Esc` で取り消せます。
+- **ダブルクリック：** デフォルトの幅に戻ります。もう一度ダブルクリックすると全幅になります。
+- **メニュー：** 右下の幅の表示か、左リボンの ↔ から開きます。幅の選択、割合と固定の切り替え、現在の幅をデフォルトに設定する操作ができます。
+- **ホットキー：** 幅を広げる、幅を狭める、全幅の切り替え、デフォルトの幅に戻す、の4つに割り当てられます。
+
+幅はすべてのノートに共通で、再起動後も保たれます。モバイルではバーが出ないため、メニューかコマンドを使ってください。
+
+幅を変えると、Obsidianの「Readable line length」（読みやすい行の長さ）がオンになります。
+
+## License
+
+[MIT](LICENSE) © fluence LLC
