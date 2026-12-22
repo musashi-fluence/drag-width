@@ -1,4 +1,4 @@
-const { getLanguage, MarkdownView, Menu, Platform, Plugin } = require("obsidian");
+import { getLanguage, MarkdownView, Menu, Platform, Plugin } from "obsidian";
 
 const UNITS = {
   "%": { label: "responsive", icon: "percent", fallback: 70, min: 20, step: 5, round: 1, presets: [60, 70, 80, 90] },
@@ -173,7 +173,7 @@ const resolveLocale = () => {
   return LOCALES[code] ?? LOCALES[base] ?? (base === "pt" ? LOCALES["pt-BR"] : LOCALES.en);
 };
 
-module.exports = class DragWidthPlugin extends Plugin {
+export default class DragWidthPlugin extends Plugin {
   async onload() {
     this.locale = resolveLocale();
     const data = await this.loadData();
@@ -544,4 +544,4 @@ module.exports = class DragWidthPlugin extends Plugin {
       standard: this.standard,
     });
   }
-};
+}

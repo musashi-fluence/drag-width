@@ -1,0 +1,15 @@
+{
+  "name": "drag-width",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Drag the edges of your notes to set their width as a percentage of the pane, or in pixels.",
+  "license": "MIT",
+  "author": "fluence LLC",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --external:obsidian --format=cjs --platform=browser --charset=utf8 --target=es2021 --outfile=main.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
