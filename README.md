@@ -1,6 +1,6 @@
 # Drag Width
 
-Drag the edges of your notes to set their width, as a percentage of the pane or in pixels.
+An [Obsidian](https://obsidian.md) plugin that lets you drag the edges of your notes to set their width, as a percentage of the pane or in pixels.
 
 [日本語](#日本語)
 
@@ -65,7 +65,7 @@ If the plugin is useful to you, you can support its development on [Buy Me a Cof
 
 ## 日本語
 
-ノート本文の左右に出るバーをドラッグして、本文の幅を変えるプラグインです。
+[Obsidian](https://obsidian.md)用のプラグインです。ノート本文の左右に出るバーをドラッグして、本文の幅を変えられます。
 
 ### 使い方
 
