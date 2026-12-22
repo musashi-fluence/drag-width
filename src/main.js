@@ -16,7 +16,6 @@ const ANIMATION_MS = 200;
 
 const LOCALES = {
   en: {
-    ribbon: "Change note width",
     widen: "Increase width",
     narrow: "Decrease width",
     toggleFull: "Toggle full width",
@@ -31,7 +30,6 @@ const LOCALES = {
     support: "Support development",
   },
   ja: {
-    ribbon: "ノートの幅を変更",
     widen: "幅を広げる",
     narrow: "幅を狭める",
     toggleFull: "全幅を切り替える",
@@ -46,7 +44,6 @@ const LOCALES = {
     support: "開発を支援",
   },
   zh: {
-    ribbon: "更改笔记宽度",
     widen: "增加宽度",
     narrow: "减小宽度",
     toggleFull: "切换全宽",
@@ -61,7 +58,6 @@ const LOCALES = {
     support: "支持开发",
   },
   "zh-TW": {
-    ribbon: "變更筆記寬度",
     widen: "增加寬度",
     narrow: "減少寬度",
     toggleFull: "切換全寬",
@@ -76,7 +72,6 @@ const LOCALES = {
     support: "支持開發",
   },
   ko: {
-    ribbon: "노트 너비 변경",
     widen: "너비 늘리기",
     narrow: "너비 줄이기",
     toggleFull: "전체 너비 전환",
@@ -91,7 +86,6 @@ const LOCALES = {
     support: "개발 후원하기",
   },
   es: {
-    ribbon: "Cambiar ancho de la nota",
     widen: "Aumentar ancho",
     narrow: "Reducir ancho",
     toggleFull: "Alternar ancho completo",
@@ -106,7 +100,6 @@ const LOCALES = {
     support: "Apoyar el desarrollo",
   },
   fr: {
-    ribbon: "Modifier la largeur de la note",
     widen: "Augmenter la largeur",
     narrow: "Réduire la largeur",
     toggleFull: "Basculer en pleine largeur",
@@ -121,7 +114,6 @@ const LOCALES = {
     support: "Soutenir le développement",
   },
   de: {
-    ribbon: "Notizbreite ändern",
     widen: "Breite vergrößern",
     narrow: "Breite verkleinern",
     toggleFull: "Volle Breite umschalten",
@@ -136,7 +128,6 @@ const LOCALES = {
     support: "Entwicklung unterstützen",
   },
   "pt-BR": {
-    ribbon: "Alterar largura da nota",
     widen: "Aumentar largura",
     narrow: "Diminuir largura",
     toggleFull: "Alternar largura total",
@@ -151,7 +142,6 @@ const LOCALES = {
     support: "Apoiar o desenvolvimento",
   },
   ru: {
-    ribbon: "Изменить ширину заметки",
     widen: "Увеличить ширину",
     narrow: "Уменьшить ширину",
     toggleFull: "Переключить полную ширину",
@@ -187,7 +177,6 @@ export default class DragWidthPlugin extends Plugin {
     this.statusEl = this.addStatusBarItem();
     this.statusEl.addClass("drag-width-status", "mod-clickable");
     this.registerDomEvent(this.statusEl, "click", (event) => this.openMenu(event));
-    this.addRibbonIcon("move-horizontal", this.t("ribbon"), (event) => this.openMenu(event));
 
     this.addCommand({ id: "widen", name: this.t("widen"), callback: () => this.nudge(1) });
     this.addCommand({ id: "narrow", name: this.t("narrow"), callback: () => this.nudge(-1) });

@@ -1,7 +1,7 @@
 {
   "id": "drag-width",
   "name": "Drag Width",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.8.7",
   "description": "Drag the edges of your notes to set their width as a percentage of the pane, or in pixels.",
   "author": "fluence LLC",

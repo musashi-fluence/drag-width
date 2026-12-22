@@ -19,7 +19,7 @@ An [Obsidian](https://obsidian.md) plugin that lets you drag the edges of your n
 | Drag a bar | Change the width. It snaps to the default and full widths. |
 | Press `Esc` while dragging | Cancel and go back to the previous width |
 | Double-click a bar | Switch between the default and full widths |
-| Click the width in the status bar, or the ↔ ribbon icon | Open the menu |
+| Click the width in the status bar | Open the menu |
 
 These commands can be given hotkeys in **Settings → Hotkeys**:
 
@@ -71,7 +71,7 @@ If the plugin is useful to you, you can support its development on [Buy Me a Cof
 
 - **ドラッグ：** バーを左右に動かすと、本文の幅が変わります。本文は中央に揃ったままです。デフォルトの幅と全幅の近くでは、自動でぴったり合わせます。ドラッグ中に `Esc` を押すと、元の幅に戻ります。
 - **ダブルクリック：** バーをダブルクリックすると、デフォルトの幅と全幅を切り替えます。
-- **メニュー：** 右下の「幅 ○○」か、左端の ↔ アイコンを押すと開きます。幅の選択や、デフォルトの幅の設定ができます。
+- **メニュー：** 右下の「幅 ○○」を押すと開きます。幅の選択や、デフォルトの幅の設定ができます。
 - **ホットキー：** 「幅を広げる」「幅を狭める」「全幅を切り替える」「デフォルトの幅に戻す」に、キーを割り当てられます。
 
 ### 幅の単位
